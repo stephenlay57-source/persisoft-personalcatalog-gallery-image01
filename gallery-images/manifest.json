@@ -53,7 +53,9 @@
       "uploadedAt": "2026-12-01T07:52:32.942Z",
       "source": "github",
       "repoKey": "stephenlay57-source/persisoft-personalcatalog-gallery-image01",
-      "repoName": "persisoft-personalcatalog-gallery-image01"
+      "repoName": "persisoft-personalcatalog-gallery-image01",
+      "title": "HINO-17201-E0E60.webp",
+      "label": "Foto Fisik"
     },
     {
       "fileName": "1796111546405-n49v-hino-04431-e0180.webp",
@@ -81,14 +83,14 @@
     {
       "fileName": "1796111535473-l4an-hino-04477-e0451.webp",
       "originalName": "HINO 04477-E0451.webp",
+      "title": "HINO-04477-E0451.webp",
       "url": "https://cdn.jsdelivr.net/gh/stephenlay57-source/persisoft-personalcatalog-gallery-image01@main/gallery-images/1796111535473-l4an-hino-04477-e0451.webp",
       "mimeType": "image/webp",
       "byteSize": 74342,
       "uploadedAt": "2026-12-01T07:52:17.259Z",
       "source": "github",
       "repoKey": "stephenlay57-source/persisoft-personalcatalog-gallery-image01",
-      "repoName": "persisoft-personalcatalog-gallery-image01",
-      "title": "HINO-04477-E0451.webp"
+      "repoName": "persisoft-personalcatalog-gallery-image01"
     }
   ]
 }
