@@ -16,15 +16,15 @@
     {
       "fileName": "1796263602001-1wzv-hino-27060-ew061-ng_-2.webp",
       "originalName": "HINO-27060-EW061-NG_(2).webp",
+      "title": "HINO-27060-EW061-NG_(2).webp",
+      "label": "Foto Fisik",
       "url": "https://cdn.jsdelivr.net/gh/stephenlay57-source/persisoft-personalcatalog-gallery-image01@main/gallery-images/1796263602001-1wzv-hino-27060-ew061-ng_-2.webp",
       "mimeType": "image/webp",
       "byteSize": 68694,
       "uploadedAt": "2026-12-03T02:06:43.614Z",
       "source": "github",
       "repoKey": "stephenlay57-source/persisoft-personalcatalog-gallery-image01",
-      "repoName": "persisoft-personalcatalog-gallery-image01",
-      "title": "HINO-27060-EW061-NG_(2).webp",
-      "label": "Foto Fisik"
+      "repoName": "persisoft-personalcatalog-gallery-image01"
     },
     {
       "fileName": "1796263597097-xqe6-hino-27060-ew061-ng_-3.webp",
@@ -35,7 +35,9 @@
       "uploadedAt": "2026-12-03T02:06:38.814Z",
       "source": "github",
       "repoKey": "stephenlay57-source/persisoft-personalcatalog-gallery-image01",
-      "repoName": "persisoft-personalcatalog-gallery-image01"
+      "repoName": "persisoft-personalcatalog-gallery-image01",
+      "title": "HINO-27060-EW061-NG_(3).webp",
+      "label": "Foto Fisik"
     },
     {
       "fileName": "1796263592842-4wmb-hino-28100-ew051-ng.webp",
