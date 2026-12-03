@@ -1,6 +1,17 @@
 {
   "images": [
     {
+      "fileName": "1796265461664-f6wn-hino-37110-ew010-ng_-2.webp",
+      "originalName": "HINO-37110-EW010-NG_(2).webp",
+      "url": "https://cdn.jsdelivr.net/gh/stephenlay57-source/persisoft-personalcatalog-gallery-image01@main/gallery-images/1796265461664-f6wn-hino-37110-ew010-ng_-2.webp",
+      "mimeType": "image/webp",
+      "byteSize": 105172,
+      "uploadedAt": "2026-12-03T02:37:43.565Z",
+      "source": "github",
+      "repoKey": "stephenlay57-source/persisoft-personalcatalog-gallery-image01",
+      "repoName": "persisoft-personalcatalog-gallery-image01"
+    },
+    {
       "fileName": "1796263606267-2b2l-hino-27060-ew061-ng.webp",
       "originalName": "HINO-27060-EW061-NG.webp",
       "title": "HINO-27060-EW061-NG.webp",
@@ -107,15 +118,15 @@
     {
       "fileName": "1796263566656-8dx1-hino-23670-e0400_-2.webp",
       "originalName": "HINO-23670-E0400_(2).webp",
+      "title": "HINO-23670-E0400_(2).webp",
+      "label": "Foto Fisik",
       "url": "https://cdn.jsdelivr.net/gh/stephenlay57-source/persisoft-personalcatalog-gallery-image01@main/gallery-images/1796263566656-8dx1-hino-23670-e0400_-2.webp",
       "mimeType": "image/webp",
       "byteSize": 73972,
       "uploadedAt": "2026-12-03T02:06:08.460Z",
       "source": "github",
       "repoKey": "stephenlay57-source/persisoft-personalcatalog-gallery-image01",
-      "repoName": "persisoft-personalcatalog-gallery-image01",
-      "title": "HINO-23670-E0400_(2).webp",
-      "label": "Foto Fisik"
+      "repoName": "persisoft-personalcatalog-gallery-image01"
     },
     {
       "fileName": "1796181059844-q8rv-mitsubishi-16143-04702.webp",
