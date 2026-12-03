@@ -1,18 +1,29 @@
 {
   "images": [
     {
+      "fileName": "1796267891298-v6ce-hino-48247-ev050_-2.webp",
+      "originalName": "HINO-48247-EV050_(2).webp",
+      "url": "https://cdn.jsdelivr.net/gh/stephenlay57-source/persisoft-personalcatalog-gallery-image01@main/gallery-images/1796267891298-v6ce-hino-48247-ev050_-2.webp",
+      "mimeType": "image/webp",
+      "byteSize": 257784,
+      "uploadedAt": "2026-12-03T03:18:13.348Z",
+      "source": "github",
+      "repoKey": "stephenlay57-source/persisoft-personalcatalog-gallery-image01",
+      "repoName": "persisoft-personalcatalog-gallery-image01"
+    },
+    {
       "fileName": "1796265466494-d3as-hino-37110-ew010-ng.webp",
       "originalName": "HINO-37110-EW010-NG.webp",
+      "title": "HINO-37110-EW010-NG.webp",
+      "label": "Foto Fisik",
+      "notes": "Part number Hino non-genuine 37110-E0530",
       "url": "https://cdn.jsdelivr.net/gh/stephenlay57-source/persisoft-personalcatalog-gallery-image01@main/gallery-images/1796265466494-d3as-hino-37110-ew010-ng.webp",
       "mimeType": "image/webp",
       "byteSize": 55694,
       "uploadedAt": "2026-12-03T02:37:48.408Z",
       "source": "github",
       "repoKey": "stephenlay57-source/persisoft-personalcatalog-gallery-image01",
-      "repoName": "persisoft-personalcatalog-gallery-image01",
-      "title": "HINO-37110-EW010-NG.webp",
-      "label": "Foto Fisik",
-      "notes": "Part number Hino non-genuine 37110-E0530"
+      "repoName": "persisoft-personalcatalog-gallery-image01"
     },
     {
       "fileName": "1796265461664-f6wn-hino-37110-ew010-ng_-2.webp",
